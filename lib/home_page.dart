@@ -1,4 +1,5 @@
-import 'package:aula01/widgets/welcome_text.dart';
+import 'package:aula01/widgets/app_title.dart';
+import 'package:aula01/widgets/custom_button.dart';
 import 'package:flutter/material.dart';
 
 class HomePage extends StatelessWidget {
@@ -7,13 +8,22 @@ class HomePage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: const Text('Bem vindo ao Flutter')),
-      body: const Center(child: WelcomeText()),
-      floatingActionButton: FloatingActionButton(
-        onPressed: () {
-          print('Botão Ativado');
-        },
-        child: const Icon(Icons.add),
+      appBar: AppBar(title: const Text('Atividade 02')),
+      body: Center(
+        child: Column(
+          mainAxisAlignment: MainAxisAlignment.center,
+          crossAxisAlignment: CrossAxisAlignment.center,
+
+          children: [
+            AppTitle(),
+            CustomButton(
+              text: "Pressione aqui",
+              onPressed: () {
+                print("O botão foi pressionado");
+              },
+            ),
+          ],
+        ),
       ),
     );
   }
