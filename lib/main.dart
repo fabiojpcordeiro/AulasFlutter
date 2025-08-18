@@ -1,4 +1,4 @@
-import 'package:aula01/home_page.dart';
+import 'package:aula01/app_routes.dart';
 import 'package:flutter/material.dart';
 
 void main() {
@@ -11,12 +11,10 @@ class MyApp extends StatelessWidget {
   // This widget is the root of your application.
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(title: "Atividade 02", home: HomePage());
+    return MaterialApp(
+      debugShowCheckedModeBanner: false,
+      initialRoute: AppRoutes.home,
+      routes:AppRoutes.routes,
+    );
   }
 }
-
-
-//Deletei aquele resto de código do projeto padrão
-//do Flutter já que nao era mais util.
-
-

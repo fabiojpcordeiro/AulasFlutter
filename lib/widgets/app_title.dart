@@ -7,7 +7,7 @@ class AppTitle extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return const Text(
-      'Este é o título do meu App',
+      'Usando Navigator',
       style: TextStyle(
         fontSize: 30,
         fontWeight: FontWeight.bold,
