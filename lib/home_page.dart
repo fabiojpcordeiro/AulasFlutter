@@ -18,9 +18,9 @@ class HomePage extends StatelessWidget {
           children: [
             AppTitle(),
             CustomButton(
-              text: "Página de detalhes",
+              text: "Listagem de Maquinas",
               onPressed: () {
-                Navigator.pushNamed(context, AppRoutes.detalhes);
+                Navigator.pushNamed(context, AppRoutes.listagemDeMaquinas);
               },
             ),
           ],
